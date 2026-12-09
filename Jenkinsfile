@@ -9,7 +9,7 @@ pipeline {
     stages {
         stage('Install') {
             steps {
-                sh 'python3 -m venv .venv && pip install -q pytest'
+                sh 'python3 -m venv .venv && .venv/bin/python -m pip install -q pytest'
             }
         }
         stage('Test') {
