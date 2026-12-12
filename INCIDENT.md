@@ -30,7 +30,7 @@ Fix: Wrapped the down device list comprehension in sorted() in linkwatch.py.
 
 Prevent: Add tests that verify the ordering of returned device lists.
 
-Fault 4: GitHub Actions uses the wrong branch name
+## Fault 4: GitHub Actions uses the wrong branch name
 
 Symptom: The GitHub Actions workflow would not run when changes were pushed to the main branch.
 
@@ -70,7 +70,7 @@ Fix: Changed ports: "8804:8804" to a list containing "- 8804:8804".
 
 Prevent: Validate compose.yaml using docker compose config before deploying.
 
-Fault 8: Invalid Ansible cache_valid_time value
+## Fault 8: Invalid Ansible cache_valid_time value
 
 Symptom: The Ansible playbook could fail because cache_valid_time was configured with an invalid value.
 
